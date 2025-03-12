@@ -1,0 +1,32 @@
+
+## **Installation Guide**
+Follow these steps to set up and run EventLink:
+
+### **1. Install Dependencies**
+Ensure you have **Node.js** and **Expo CLI** installed.
+
+**Install Node.js globally:**
+https://nodejs.org/en
+
+**Install Expo CLI globally:**
+`npm install -g expo-cli`
+
+**Install the Expo Go App on your Device:**
+This allows you to view the app with changes in real time. 
+https://apps.apple.com/us/app/expo-go/id982107779
+
+### **2. Clone the project and navigate to the directory**
+`git clone <your-repository-url>`
+`cd <your-project-folder>`
+
+### **3. Install Local Dependencies**
+`npm install`
+
+If you encounter permission issues when installing anything, use `sudo npm install`
+
+### **4. Run the Application**
+`npx expo start`
+
+If you encounter an issue when trying to start up the app, run  `npx expo start --c` to clear the module cache.
+
+The terminal will prompt you a QR code to scan with your device's camera to open the app. You can also press 'w' to view the app in a local host window. (For best results, run it on a mobile device!)
