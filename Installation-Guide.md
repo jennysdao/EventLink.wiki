@@ -16,8 +16,9 @@ This allows you to view the app with changes in real time.
 https://apps.apple.com/us/app/expo-go/id982107779
 
 ### **2. Clone the project and navigate to the directory**
-`git clone <your-repository-url>`
-`cd <your-project-folder>`
+`git clone https://github.com/jennysdao/EventLink.git`
+
+`cd EventLink`
 
 ### **3. Install Local Dependencies**
 `npm install`
