@@ -23,7 +23,12 @@ https://apps.apple.com/us/app/expo-go/id982107779
 ### **3. Install Local Dependencies**
 `npm install`
 
-If you encounter permission issues when installing anything, use `sudo npm install`
+If you encounter dependency conflict issues when installing, use `npm install --legacy-peer-deps`
+
+If you encounter permission issues when installing anything, use `sudo` before the command, such as:
+
+`sudo npm install --legacy-peer-deps`
+
 
 ### **4. Run the Application**
 `npx expo start`
