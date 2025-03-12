@@ -15,7 +15,7 @@ https://nodejs.org/en
 This allows you to view the app with changes in real time. 
 https://apps.apple.com/us/app/expo-go/id982107779
 
-### **2. Clone the project and navigate to the directory**
+### **2. Clone the project and navigate to the directory in the project's terminal**
 `git clone https://github.com/jennysdao/EventLink.git`
 
 `cd EventLink`
