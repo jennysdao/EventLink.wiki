@@ -35,4 +35,6 @@ If you encounter permission issues when installing anything, use `sudo` before t
 
 If you encounter an issue when trying to start up the app, run  `npx expo start --c` to clear the module cache.
 
+If you encounter a permission issue when trying to start up the app, run `sudo npx expo start --c`.
+
 The terminal will prompt you a QR code to scan with your device's camera to open the app. You can also press 'w' to view the app in a local host window. (For best results, run it on a mobile device!)
